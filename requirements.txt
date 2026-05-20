@@ -1,0 +1,13 @@
+youtube-transcript-api
+deep-translator
+langchain==0.3.26
+langchain-community
+langchain-core
+langchain-groq
+langchain-experimental
+sentence-transformers
+faiss-cpu
+python-dotenv
+tiktoken
+ipykernel
+jupyter
